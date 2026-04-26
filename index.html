@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIPTOO BRIAN</title> | Brian Kiptoo</title>
+
+    <!-- ✅ Correct FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- ✅ SEO -->
+    <meta name="description" content="Brian Kiptoo Cheruiyot - Professional web developer offering modern website solutions.">
+
+    <style>
+        :root {
+            --primary: #002b5c;
+            --accent: #d62828;
+            --light: #f5f5f5;
+            --shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+
+        header a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--accent);
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .home {
+            text-align: center;
+            background: #fff;
+        }  
+
+        .<profile-img {W001.jpeg;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--accent);
+            margin-bottom: 20px;
+        }
+
+        /* Cards */
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .service-item {
+            background: var(--light);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .service-item:hover {
+            transform: scale(1.05);
+        }
+
+        .service-item i {
+            font-size: 2rem;
+            color: var(--accent);
+            margin-bottom: 10px;
+        }
+
+        /* Contact */
+        .contact-links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .contact-links a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .social-icons {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social-icons a {
+            font-size: 1.5rem;
+            color: var(--primary);
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: var(--accent);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 40px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+            nav a { margin: 0 5px; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>KIPTOO BRIAN</h1>
+    <p>Professional Web Development & Digital Solutions</p>
+    <a href="#contact">Hire Me</a>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="home">
+    <!-- ✅ Make sure profile.jpg exists -->
+    <img src="profile.jpg" alt="Brian Kiptoo" class="profile-img">
+
+    <div class="card">
+        <h2>About Brian Kiptoo</h2>
+        <p>
+            I am Brian Kiptoo Cheruiyot, a passionate Kenyan web developer focused on building 
+            modern, responsive, and user-friendly websites. I help individuals and businesses 
+            establish a strong online presence through clean design and effective digital solutions.
+        </p>
+    </div>
+</section>
+
+<section id="services">
+    <h2 style="text-align:center">My Services</h2>
+
+    <div class="services-grid">
+        <div class="service-item">
+            <i class="fas fa-code"></i>
+            <h3>Web Development</h3>
+            <p>Custom websites built with modern technologies.</p>
+        </div>
+
+        <div class="service-item">
+            <i class="fas fa-pen-nib"></i>
+            <h3>Content Creation</h3>
+            <p>Engaging digital content tailored for your brand.</p>
+        </div>
+
+        <div class="service-item">
+            <i class="fas fa-comments"></i>
+            <h3>Online Consulting</h3>
+            <p>Strategy and guidance for your digital presence.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="card" style="text-align: center;">
+        <h2>Let's Work Together</h2>
+
+        <div class="contact-links">
+            <a href="mailto:ballistics124@gmail.com">
+                <i class="fas fa-envelope"></i> ballistics124@gmail.com
+            </a>
+
+            <a href="tel:+254717913807">
+                <i class="fas fa-phone"></i> +254 717 913 807
+            </a>
+        </div>
+
+        <h3>Social Media</h3>
+
+        <div class="social-icons">
+            <a href="https://wa.me/message/MIFDGWWOWMHDD1" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+
+            <a href="https://www.instagram.com/kiptoobryn" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://www.facebook.com/brooyotballistics" target="_blank">
+                <i class="fab fa-facebook"></i>
+            </a>
+
+            <a href="https://www.tiktok.com/@briankib01" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 BRIAN KIPTOO | Brian Kiptoo Cheruiyot</p>
+</footer>
+
+</body>
+</html>
